@@ -2,7 +2,7 @@
 
 > *"From Kubrick to Kurosawa, cult classics to box office hits."*
 
-**Live Demo:** [cinebot.vercel.app](https://cinebot.vercel.app)   
+**Live Demo:** [cinebot-drab.vercel.app](https://cinebot-drab.vercel.app)   
 **Built for:** Thinkly Labs — Software Engineering Assignment
 
 ---
@@ -68,7 +68,7 @@ The assignment said *"the experience you design around it is the actual assignme
 ## Run Locally
 
 ```bash
-git clone https://github.com/yourusername/cinebot
+git clone https://github.com/sumitkumar2552/cinebot
 cd cinebot
 npm install
 ```
