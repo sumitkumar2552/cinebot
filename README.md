@@ -1,36 +1,91 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🎬 CineBot — Your Cinephile AI Companion
 
-## Getting Started
+> *"From Kubrick to Kurosawa, cult classics to box office hits."*
 
-First, run the development server:
+**Live Demo:** [cinebot.vercel.app](https://cinebot.vercel.app)   
+**Built for:** Thinkly Labs — Software Engineering Assignment
+
+---
+
+## What I Built
+
+CineBot is a purpose-built movie chatbot that feels like talking to that one friend who has seen *everything*. It's not a generic AI wrapper — it's a cinephile companion with a distinct personality, cinematic UI, and deep movie knowledge.
+
+Ask it anything:
+- Full movie reviews with ratings
+- Recommendations by mood, genre, language, or director
+- Plot explanations and ending breakdowns
+- Cast, crew, trivia, and behind-the-scenes facts
+- Bollywood, Hollywood, South Indian, Korean, French — all of cinema
+
+---
+
+## Why Movies?
+
+Cinema is universal. Everyone has a favourite film, a hot take on a director, or a movie they want to understand better. I wanted to build something I'd actually use — not a demo, but a real tool. Movies also have rich enough depth (genres, eras, languages, theory) to make the bot feel genuinely knowledgeable rather than shallow.
+
+---
+
+## The Experience I Designed
+
+The assignment said *"the experience you design around it is the actual assignment"* — so I focused on that first.
+
+**Empty State:** The first thing a user sees is a cinematic hero with a popcorn icon, "Lights. Camera. Ask anything." headline, and four suggestion chips to reduce blank-slate paralysis and get users into a conversation immediately.
+
+**Loading State:** Instead of a generic spinner, the bot shows "Rolling film..." with bouncing gold dots — thematic and on-brand.
+
+**Error State:** If the API fails, a red-styled 🎞️ "Projector jammed! Try again." message appears — still cinematic, never generic.
+
+**Home Reset:** Clicking the CineBot logo from anywhere in the conversation resets to the empty state — no page reload needed.
+
+**Markdown Rendering:** Bot responses render bold text, lists, and structured reviews properly using `react-markdown` with custom gold styling for emphasis.
+
+---
+
+## UI Design Decisions
+
+- **Dark theater aesthetic** — near-black background (#0a0a0a) mimics a cinema
+- **Gold accent color** (#e8c84a) — warm, cinematic, premium feel
+- **Film grain overlay** — subtle SVG noise texture adds tactile depth
+- **Typography** — Playfair Display for headings (editorial, classic) + Lora for chat (readable, warm)
+- **Responsive** — works cleanly on mobile and desktop
+
+---
+
+## Tech Stack
+
+| Layer | Tech |
+|---|---|
+| Framework | Next.js 14 (App Router) |
+| Styling | Tailwind CSS |
+| Language | TypeScript |
+| AI | Groq API (Llama 3.3 70B) |
+| Markdown | react-markdown |
+| Deploy | Vercel |
+
+---
+
+## Run Locally
+
+```bash
+git clone https://github.com/yourusername/cinebot
+cd cinebot
+npm install
+```
+
+Create `.env.local`:
+```
+GROQ_API_KEY=your_groq_api_key_here
+```
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000)
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+---
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## AI Tools Used
 
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Built with Claude (Anthropic) for code generation and UI design direction. All prompts were written by me with specific design goals — component structure, state handling, theming, and UX decisions were directed and reviewed manually.
