@@ -9,10 +9,10 @@
 
 ## What I Built
 
-CineBot is a purpose-built movie chatbot that feels like talking to that one friend who has seen *everything*. It's not a generic AI wrapper — it's a cinephile companion with a distinct personality, cinematic UI, and deep movie knowledge.
+CineBot is a purpose-built movie chatbot that feels like talking to that one friend who has seen *everything*. It's not a generic AI wrapper — it's a cinephile companion with a distinct personality, cinematic UI, deep movie knowledge, and real-time web search for the latest releases.
 
 Ask it anything:
-- Full movie reviews with ratings
+- Full movie reviews with ratings (latest 2025-26 releases included)
 - Recommendations by mood, genre, language, or director
 - Plot explanations and ending breakdowns
 - Cast, crew, trivia, and behind-the-scenes facts
@@ -59,9 +59,16 @@ The assignment said *"the experience you design around it is the actual assignme
 | Framework | Next.js 14 (App Router) |
 | Styling | Tailwind CSS |
 | Language | TypeScript |
-| AI | Groq API (Llama 3.3 70B) |
+| AI Model | Groq API (Llama 3.3 70B) |
+| Web Search | Tavily API (real-time movie data) |
 | Markdown | react-markdown |
 | Deploy | Vercel |
+
+---
+
+## How Real-Time Search Works
+
+CineBot uses **Tavily API** to search the web in real-time when needed. For latest releases, box office data, or recent reviews — Tavily fetches live results from IMDb, news sites, and review platforms. For classic movies and general queries, the bot answers directly from its knowledge base without unnecessary search calls.
 
 ---
 
@@ -76,6 +83,7 @@ npm install
 Create `.env.local`:
 ```
 GROQ_API_KEY=your_groq_api_key_here
+TAVILY_API_KEY=your_tavily_api_key_here
 ```
 
 ```bash
