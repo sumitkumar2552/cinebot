@@ -72,20 +72,20 @@ export default function Home() {
       {/* Header */}
       <header className="flex items-center justify-between px-6 py-4 border-b border-[#ffffff0f] backdrop-blur-sm sticky top-0 z-10 bg-[#0a0a0aCC]">
         <button
-  onClick={() => { setMessages([]); setInput(""); }}
-  className="flex items-center gap-3 hover:opacity-80 transition-opacity duration-200 cursor-pointer"
->
-  <div className="w-9 h-9 rounded-full bg-[#e8c84a] flex items-center justify-center shadow-[0_0_18px_#e8c84a66]">
-    <Clapperboard size={18} className="text-black" />
-  </div>
-  <div>
-    <h1 className="text-xl font-bold tracking-widest text-[#e8c84a] uppercase" style={{ letterSpacing: "0.25em" }}>
-      CineBot
-    </h1>
-    <p className="text-[10px] text-[#ffffff44] tracking-widest uppercase">Your cinephile companion</p>
-  </div>
-</button>
-        
+          onClick={() => { setMessages([]); setInput(""); }}
+          className="flex items-center gap-3 hover:opacity-80 transition-opacity duration-200 cursor-pointer"
+        >
+          <div className="w-9 h-9 rounded-full bg-[#e8c84a] flex items-center justify-center shadow-[0_0_18px_#e8c84a66]">
+            <Clapperboard size={18} className="text-black" />
+          </div>
+          <div>
+            <h1 className="text-xl font-bold tracking-widest text-[#e8c84a] uppercase" style={{ letterSpacing: "0.25em" }}>
+              CineBot
+            </h1>
+            <p className="text-[10px] text-[#ffffff44] tracking-widest uppercase">Your cinephile companion</p>
+          </div>
+        </button>
+
         <div className="flex items-center gap-2 text-[#ffffff33] text-xs tracking-widest uppercase">
           <Film size={13} />
           <span>Est. 1895</span>
@@ -151,19 +151,19 @@ export default function Home() {
                     }`}
                   style={{ fontFamily: msg.role === "assistant" ? "'Lora', serif" : "inherit" }}
                 >
-                 {(msg.content === "Projector jammed! Try again." || msg.content === "Reel error! Try again.") ? (
-  <div className="flex items-center gap-2 text-[#ff6b6b]">
-    <span>🎞️</span>
-    <span>Projector jammed! Try again.</span>
-  </div>
-) : (
-  <ReactMarkdown>{msg.content}</ReactMarkdown>
-)}
+                  {(msg.content === "Projector jammed! Try again." || msg.content === "Reel error! Try again.") ? (
+                    <div className="flex items-center gap-2 text-[#ff6b6b]">
+                      <span>🎞️</span>
+                      <span>Projector jammed! Try again.</span>
+                    </div>
+                  ) : (
+                    <ReactMarkdown>{msg.content}</ReactMarkdown>
+                  )}
                 </div>
               </div>
             ))}
 
-            
+
 
             {/* Loading state */}
             {loading && (
